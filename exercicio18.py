@@ -3,11 +3,28 @@
 print('Exercicio 78 - Usando listas')
 lista = []
 maior = menor = 0
-for posicao, i in enumerate(range(5)):
-    lista.append(int(input(f'Digite um valor para a posição {posicao}: ')))
+for  i in range(5):
+    lista.append(int(input(f'Digite um valor para a posição {i}: ')))
+    if i == 0:
+        maior = menor = lista[i]
+    else:
+        if lista[i] > maior:
+            maior = lista[i]
+        if lista[i] < menor:
+            menor = lista[i]
 print(f'Você digitou os valores {lista}')
-print(f'O maior valor digitado foi {max(lista)} na posição {lista.index(max(lista))}')
-print(f'O menor valor digitafo foi {min(lista)} na posição {lista.index(min(lista))}')
+print(F'O maior valor digitado foi {maior}, na(s) posição(ões): ', end='')
+for i, v in enumerate(lista):
+    if v == maior:
+        print(f'{i}...',end='')
+        print()
+print(f'O menor valor digitado foi {menor}, na(s) posição(ões)', end='')
+for i, v in enumerate(lista):
+    if v == menor:
+        print(f'{i}...',end='')
+print()
+#print(f'O maior valor digitado foi {max(lista)} na posição {lista.index(max(lista))}')
+#print(f'O menor valor digitafo foi {min(lista)} na posição {lista.index(min(lista))}')
 print('-*-*' * 20)
 
 #exercicio 79
@@ -85,7 +102,7 @@ for indice, i in enumerate(range(5)):
                 if valor > valores[2]:
                     if valor > valores[3]:
                         valores.append(valor)
-                        print('O valor {valor}, foi adicionado na posição 4, posição final da lista!')
+                        print(f'O valor {valor}, foi adicionado na posição 4, posição final da lista!')
                     else:
                         valores.insert(3, valor)
                         print(f'O valor {valor}, foi adicionado na posição 3')
@@ -122,3 +139,21 @@ for indice, i in enumerate(range(5)):
             valores.insert(0, valor)
             print(f'O valor {valor}, foi adicionado na posição 0')
 print(f'A lista fina é: {valores}')
+
+#exercicio 80 simplificado
+print('Exercicio 8 simplificado')
+lista_final = []
+for c in range(5):
+    n = int(input('Digite um valor: '))
+    if c == 0 or n > lista_final[-1]:
+        lista_final.append(n)
+        print(f'Valor cadastrado na posição {c}')
+    else:
+        pos = 0
+        while pos < len(lista_final):
+            if n <= lista_final[pos]:
+                lista_final.insert(pos, n)
+                print(f'O valor {n} foi adicionado na posição {pos}')
+                break
+            pos += 1
+print(f'Os valores digitados em ordem foram {lista_final}')
