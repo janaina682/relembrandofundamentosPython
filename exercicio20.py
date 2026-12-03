@@ -45,7 +45,7 @@ numeros[1].sort()
 print(f'Os valores digitados foram : {numeros}')
 print(f'Os valores pares foram: {numeros[0]}')
 print(f'Os valores impares foram: {numeros[1]}')
-'''
+
 #exericio 86
 print('Exercicio 86 - listas e matriz')
 matriz = [[], [], []]
@@ -56,3 +56,35 @@ for indice, elemento  in enumerate(matriz):
 print(matriz)
 for elemento in matriz:
     print(elemento)
+'''
+
+#exericio 87
+print('Exercicio 87 - listas e matriz, melhorado')
+matriz = [[], [], []]
+pares = 0
+terceira = 0
+maior = 0
+for indice, elemento  in enumerate(matriz):
+    for i in range(3):
+        numero = int(input(f'Digite um valor para [{indice}, {i}]: '))
+        matriz[indice].append(numero)
+print('*-' * 20)
+for elemento in matriz:
+    print(elemento)
+print('*-' * 20)
+for elemento in matriz:
+    for i in elemento:
+        if i % 2 == 0:
+            pares += i
+print(f'A soma dos valores pares é {pares}')
+for ele in matriz:
+    for indice, e in enumerate(ele):
+        if indice == 2:
+            terceira += e 
+print(f'A soma dos valores da terceira coluna é: {terceira}')
+for indice, elemento in enumerate(matriz):
+    if indice == 1:
+        for i in elemento:
+            if i > maior:
+                maior = i
+print(f'O maior valor da segunda linha é {maior}')
