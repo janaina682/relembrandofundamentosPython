@@ -30,7 +30,7 @@ print()
 print('O menor peso foi de 70kg. E foi o peso de ',end='')
 for p in leve:
     print(p[0],end=', ')
-'''
+
 #exercicio 85
 print('Exercicio 85 - listas e numeros')
 numeros = [[], []]
@@ -45,3 +45,14 @@ numeros[1].sort()
 print(f'Os valores digitados foram : {numeros}')
 print(f'Os valores pares foram: {numeros[0]}')
 print(f'Os valores impares foram: {numeros[1]}')
+'''
+#exericio 86
+print('Exercicio 86 - listas e matriz')
+matriz = [[], [], []]
+for indice, elemento  in enumerate(matriz):
+    for i in range(3):
+        numero = int(input(f'Digite um valor para [{indice}, {i}]: '))
+        matriz[indice].append(numero)
+print(matriz)
+for elemento in matriz:
+    print(elemento)
