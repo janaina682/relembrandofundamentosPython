@@ -1,4 +1,3 @@
-'''
 #exercicio 84
 print('Exercicio 84 - lista dentro de lista')
 pessoas = list()
@@ -56,7 +55,7 @@ for indice, elemento  in enumerate(matriz):
 print(matriz)
 for elemento in matriz:
     print(elemento)
-'''
+
 
 #exericio 87
 print('Exercicio 87 - listas e matriz, melhorado')
@@ -88,3 +87,4 @@ for indice, elemento in enumerate(matriz):
             if i > maior:
                 maior = i
 print(f'O maior valor da segunda linha é {maior}')
+
